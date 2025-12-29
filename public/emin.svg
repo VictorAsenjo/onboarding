@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Fondo circular con gradiente -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#003876"/>
+      <stop offset="100%" style="stop-color:#0057B8"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00A3E0"/>
+      <stop offset="100%" style="stop-color:#00D4FF"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Círculo base -->
+  <circle cx="32" cy="32" r="30" fill="url(#bgGrad)"/>
+  
+  <!-- Edificio/Empresa (representando Grupo Emin) -->
+  <rect x="18" y="28" width="12" height="20" rx="1" fill="white" opacity="0.95"/>
+  <rect x="20" y="31" width="3" height="3" rx="0.5" fill="#003876"/>
+  <rect x="25" y="31" width="3" height="3" rx="0.5" fill="#003876"/>
+  <rect x="20" y="36" width="3" height="3" rx="0.5" fill="#003876"/>
+  <rect x="25" y="36" width="3" height="3" rx="0.5" fill="#003876"/>
+  <rect x="22" y="42" width="4" height="6" rx="0.5" fill="#003876"/>
+  
+  <!-- Birrete de graduación (inducción/capacitación) -->
+  <path d="M32 14 L48 22 L32 30 L16 22 Z" fill="url(#accentGrad)"/>
+  <rect x="30" y="22" width="4" height="10" fill="white"/>
+  <ellipse cx="32" cy="22" rx="8" ry="3" fill="white" opacity="0.9"/>
+  
+  <!-- Borla del birrete -->
+  <circle cx="42" cy="20" r="2" fill="#FFD700"/>
+  <line x1="42" y1="22" x2="42" y2="28" stroke="#FFD700" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="42" cy="29" r="1.5" fill="#FFD700"/>
+  
+  <!-- Persona/Usuario -->
+  <circle cx="40" cy="36" r="5" fill="white"/>
+  <path d="M32 48 Q32 42 40 41 Q48 42 48 48 Z" fill="white"/>
+  
+  <!-- Checkmark de completado -->
+  <circle cx="50" cy="50" r="8" fill="#10B981"/>
+  <path d="M46 50 L49 53 L55 47" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
